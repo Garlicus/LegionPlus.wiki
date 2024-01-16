@@ -56,3 +56,14 @@ Wraith | pilot_light wraith | wraith_base | pilot_light_wraith
 * Models that end with _w or start with ptpov_ are Third Person models
 * Models that end with _v or start with pov_ are POV (First Person) models (Only use for 1st person inspect animation)
 
+## Installing needed addons 
+* Blender
+Make sure to install the chosen Addons as a Zip File, do not extract them.
+  * Recommended Model importer: [Cast Importer](https://github.com/dtzxporter/cast) for Both Models and Animations
+  * Fallback if cast does not work for you: [SEModel](https://github.com/dtzxporter/io_model_semodel/tree/blender-28) and [SEAnim](https://github.com/SE2Dev/io_anim_seanim) importer
+  * [Apex Toolbox](https://github.com/Gl2imm/Apex-Toolbox) for texturing Models and other features to assist with creating apex renders
+  * [Apex Shader]( https://github.com/seilotte/Blender-Stuff/tree/main/Group%20Nodes/shader%20editor)
+  * [Map Importer](https://github.com/llennoco22/Apex-mprt-importer-for-Blender ) for [importing Maps](https://www.youtube.com/watch?v=8cNTJZtdnEs)
+* Maya
+  * [SEModel & SEAnim importer: ](https://github.com/dtzxporter/SETools)
+  * [Cast Importer](https://github.com/dtzxporter/cast)
